@@ -1,6 +1,6 @@
 # Java backend exercises
 
-[![Java lab builds](https://github.com/Yeswant0106/SampleProject/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/SampleProject/actions/workflows/ci.yml)
+[![Java lab builds](https://github.com/Yeswant0106/spring-hibernate-backend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/spring-hibernate-backend/actions/workflows/ci.yml)
 
 Java coursework covering Hibernate, Spring and REST APIs.
 
